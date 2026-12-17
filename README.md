@@ -1,41 +1,41 @@
-# Yaz Okulu Ders Kayıt Sistemi
+# Summer School Course Registration
 
-Öğrencilerin yaz okulu derslerine kontenjana göre kaydolduğu, öğretmenlerin ders, not ve duyuruları yönettiği web uygulaması. Üniversitedeki Proje-1 dersi için hazırladım.
+A web app where students register for summer school courses based on available places, and teachers manage courses, grades and announcements. I prepared it for a project course at university.
 
-Hazır bir öğrenci bilgi sistemi projesini temel alıp yaz okulu ders kayıt sistemine uyarladım. Bu depoda benim eklediğim sayfaların kodu ve uygulamanın ekran görüntüleri var.
+I took an existing student information system as the base and adapted it into a summer school registration system. This repository contains the code of the pages I added and screenshots of the app. The interface is in Turkish.
 
-## Eklediğim sayfalar
+## Pages I added
 
-| Sayfa | Ne yapar? |
+| Page | Purpose |
 |---|---|
-| `OgrenciDersKaydı.aspx` | Dersleri kontenjanlarıyla listeler ve öğrenciyi seçtiği derse kaydeder. Her kayıtta kontenjan bir azalır. Dolu derse kayıt yapılmaz, aynı ders iki kez seçilemez. |
-| `OgrenciDersler.aspx` | Öğrencinin kayıtlı olduğu dersleri gösterir. |
-| `OgrenciBul.aspx` | Öğretmenin öğrenciyi adıyla veya numarasıyla aramasını sağlar. |
+| `OgrenciDersKaydı.aspx` | Course registration: lists the courses with their remaining places and registers the student for the selected one. Each registration reduces the number of places by one. Full courses cannot be selected, and the same course cannot be selected twice. |
+| `OgrenciDersler.aspx` | My courses: shows the courses the student is registered for. |
+| `OgrenciBul.aspx` | Student search: lets teachers find a student by name or number. |
 
-Kodlar `sayfalar/` klasöründedir.
+The code is in the `sayfalar/` folder.
 
-## Ekran görüntüleri
+## Screenshots
 
-### Ders kaydı
+### Course registration
 
-![Ders kaydı](docs/ders-kaydi.png)
+![Course registration](docs/ders-kaydi.png)
 
-### Kayıtlı dersler
+### Registered courses
 
-![Kayıtlı dersler](docs/kayitli-dersler.png)
+![Registered courses](docs/kayitli-dersler.png)
 
-### Öğrenci bul
+### Student search
 
-![Öğrenci bul](docs/ogrenci-bul.png)
+![Student search](docs/ogrenci-bul.png)
 
-### Öğretmen paneli: ders listesi
+### Teacher panel: course list
 
-![Ders listesi](docs/ders-listesi.png)
+![Course list](docs/ders-listesi.png)
 
-### Giriş
+### Login
 
-![Giriş](docs/giris.png)
+![Login](docs/giris.png)
 
-## Kullanılan teknolojiler
+## Technologies
 
 C#, ASP.NET Web Forms, SQL Server, ADO.NET, Bootstrap, HTML, CSS
