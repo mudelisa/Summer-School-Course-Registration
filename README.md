@@ -2,7 +2,7 @@
 
 Öğrencilerin yaz okulu derslerine kontenjana göre kaydolduğu, öğretmenlerin ders, not ve duyuruları yönettiği web uygulaması. Üniversitedeki Proje-1 dersi için hazırladım.
 
-Projenin temeli [Enes-ets34/OgrenciBilgiSistemiWEB](https://github.com/Enes-ets34/OgrenciBilgiSistemiWEB) adlı öğrenci bilgi sistemidir. Ben bunu yaz okulu ders kayıt sistemine uyarladım. Bu depoda benim eklediğim sayfaların kodu ve uygulamanın ekran görüntüleri var, temel projenin kodu kendi deposundadır.
+Hazır bir öğrenci bilgi sistemi projesini temel alıp yaz okulu ders kayıt sistemine uyarladım. Bu depoda benim eklediğim sayfaların kodu ve uygulamanın ekran görüntüleri var.
 
 ## Eklediğim sayfalar
 
